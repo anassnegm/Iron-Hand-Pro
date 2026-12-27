@@ -1,14 +1,26 @@
-# Iron Hand Pro — Real-Time ASL Recognition & Speech Synthesis Suite
+# Iron Hand Pro: Real-Time ASL Recognition & Speech Synthesis Suite
 
-> **Honors & Awards (AASTMT CCIT — Spring 2026)**
-> - **Best Project Award — Introduction to Artificial Intelligence**
+> **Honors & Awards (AASTMT CCIT, Spring 2026)**
+> - **Best Project Award: Introduction to Artificial Intelligence**
 
 > **Source Code Notice:** Source code is kept private and is available for live technical walkthroughs during interviews.
 
 ---
 
 ## Overview
-**Iron Hand Pro** is a fully offline assistive communication desktop suite that translates 26 A–Z American Sign Language (ASL) gestures into real-time text and offline speech using **MediaPipe Hands** 3D landmark extraction, **19 scale- and rotation-invariant geometric joint angles**, and a lightweight **Scikit-Learn `HistGradientBoostingClassifier`**—sustaining **20–25 FPS** on a standard laptop CPU with zero GPU or cloud dependency.
+**Iron Hand Pro** is a fully offline assistive communication desktop suite that translates 26 A–Z American Sign Language (ASL) gestures into real-time text and offline speech using **MediaPipe Hands** 3D landmark extraction, **19 scale- and rotation-invariant geometric joint angles**, and a lightweight **Scikit-Learn `HistGradientBoostingClassifier`**, sustaining **20–25 FPS** on a standard laptop CPU with zero GPU or cloud dependency.
+
+## Screenshots
+
+| Live ASL Recognition HUD (`L` @ 99.8% Confidence) | Transcript Export & Offline Speech (`W` @ 100.0%) |
+| :---: | :---: |
+| ![Iron Hand Pro live ASL recognition HUD](screenshots/01-live-asl-recognition-hud.png) | ![Iron Hand Pro transcript save and speech synthesis](screenshots/02-transcript-and-speech-export.png) |
+| *Real-time MediaPipe 21-point hand skeleton, corner viewfinder reticle, and 1.5s hold progress bar.* | *Committed text buffer with one-click offline speech synthesis and timestamped `.txt` transcript export.* |
+
+| Real-Time 3D Hand Landmark Tracking (`V` @ 96.3%) |
+| :---: |
+| ![Iron Hand Pro 3D landmark tracking HUD](screenshots/03-realtime-3d-landmark-tracking.png) |
+| *Scale- and rotation-invariant 19-angle inference running on a standard laptop CPU with zero cloud calls.* |
 
 ## Offline Machine Learning Pipeline
 
@@ -29,7 +41,7 @@ flowchart LR
 | **Stratified Validation Accuracy (26 A–Z Classes)** | **97.67%** |
 | **Macro F1-Score** | **97.46%** |
 | **Cleaned Training / Eval Samples** | **60,347** A–Z rows (filtered from 63,676 detected hands / 87,000 raw images) |
-| **Model Footprint Compression** | **6.50 MB** (`HistGradientBoostingClassifier`) vs. **867.5 MB** (500-tree Random Forest) — **133.5× smaller** |
+| **Model Footprint Compression** | **6.50 MB** (`HistGradientBoostingClassifier`) vs. **867.5 MB** (500-tree Random Forest), **133.5× smaller** |
 | **Real-Time Inference Throughput** | **20–25 FPS** on standard laptop CPU (zero GPU or cloud dependency) |
 
 ## Key Engineering Highlights
@@ -41,4 +53,4 @@ flowchart LR
 `Python 3.11` · `OpenCV` · `MediaPipe Hands` · `NumPy` · `Pandas` · `Scikit-Learn` (`HistGradientBoostingClassifier`, `RandomForestClassifier`) · `Joblib` · `CustomTkinter` · `Pillow` · `pyttsx3` · `PyAutoGUI`
 
 ---
-**Contact:** `anasnegm7@gmail.com` · [LinkedIn](https://www.linkedin.com/in/anas-negm-691163349) · [GitHub](https://github.com/anassnegm)
+**Contact:** `anasnegm7@gmail.com` · [Portfolio](https://anas-negm.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anas-negm-691163349) · [GitHub](https://github.com/anassnegm)
